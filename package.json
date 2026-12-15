@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-anhtan7d123-one-line-real-pain-deployi-20261215-kkc1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one funny line about deploying on a Friday to entry.txt.",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
